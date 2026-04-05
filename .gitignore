@@ -1,0 +1,10 @@
+# Claude Code
+.claude/settings.local.json
+
+# macOS
+.DS_Store
+
+# 민감 데이터
+*.env
+.env*
+secrets.*
